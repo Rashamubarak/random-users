@@ -1,0 +1,21 @@
+<div class="container">
+
+  <h1>Random User Generator</h1>
+
+  <button (click)="fetchUser()">Get Random User</button>
+
+  <p *ngIf="loading">Loading...</p>
+
+  <div *ngIf="user" class="card">
+
+    <img [src]="user.picture.large">
+
+    <h2>{{ user.name.first }} {{ user.name.last }}</h2>
+
+    <p>Email: {{ user.email }}</p>
+    <p>Phone: {{ user.phone }}</p>
+    <p>Country: {{ user.location.country }}</p>
+
+  </div>
+
+</div>
